@@ -165,6 +165,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Chores
 
+- **deps-dev**: Bump globals from 16.5.0 to 17.13.0 (#85)
 - **deps-dev**: Bump @eslint/js from 9.39.5 to 10.0.1 (#78)
 - **deps-dev**: Bump typescript from 5.9.3 to 6.0.3 (#76)
 - **deps-dev**: Bump vite from 7.3.6 to 7.3.7 (#88)
@@ -185,6 +186,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
