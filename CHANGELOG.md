@@ -165,6 +165,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Chores
 
+- **deps-dev**: Bump eslint from 10.15.0 to 10.16.0 (#91)
 - **deps-dev**: Bump @vitejs/plugin-react from 4.7.0 to 5.2.0 (#87)
 - **deps-dev**: Bump globals from 16.5.0 to 17.13.0 (#85)
 - **deps-dev**: Bump @eslint/js from 9.39.5 to 10.0.1 (#78)
@@ -187,6 +188,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
