@@ -165,6 +165,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Chores
 
+- **deps-dev**: Bump globals from 17.13.0 to 17.15.0 (#93)
 - **deps**: Bump @radix-ui/react-label from 2.1.15 to 2.1.18 (#94)
 - **deps**: Bump react and @types/react (#90)
 - **deps-dev**: Bump eslint from 10.15.0 to 10.16.0 (#91)
@@ -190,6 +191,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
