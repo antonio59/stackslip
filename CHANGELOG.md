@@ -165,6 +165,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Chores
 
+- **deps-dev**: Bump typescript-eslint from 8.74.0 to 8.76.0 (#95)
 - **deps**: Bump @radix-ui/react-slot from 1.3.3 to 1.5.3 (#96)
 - **deps-dev**: Bump vite from 7.3.7 to 7.3.8 (#98)
 - **deps-dev**: Bump globals from 17.13.0 to 17.15.0 (#93)
@@ -193,6 +194,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
