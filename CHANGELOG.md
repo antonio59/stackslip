@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 
 ### Bug Fixes
 
+- **deps**: Patch transitive cross-spawn, minimatch, and semver (#101)
 - **deps**: Clear Dependabot and OSV security alerts (#89)
 - Use crypto.getRandomValues for receipt codes
 - Update ko-fi link to antoniojasmith
@@ -196,6 +197,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
