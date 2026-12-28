@@ -165,6 +165,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Chores
 
+- **deps**: Bump @radix-ui/react-dropdown-menu from 2.1.24 to 2.3.1 (#100)
 - **deps-dev**: Bump postcss from 8.5.33 to 8.5.35 (#99)
 - **deps-dev**: Bump typescript-eslint from 8.74.0 to 8.76.0 (#95)
 - **deps**: Bump @radix-ui/react-slot from 1.3.3 to 1.5.3 (#96)
@@ -195,6 +196,7 @@ Signed-off-by: dependabot[bot] <support@github.com>
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
